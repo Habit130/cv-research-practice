@@ -166,4 +166,4 @@ runs/        # 你的工作区 —— 你的实践闭环在这里进行
 
 ## 维护者层
 
-仓库里的 [AGENTS.md](AGENTS.md)、[CLAUDE.md](CLAUDE.md)、[CONTEXT.md](CONTEXT.md) 与 [docs/](docs/) 是维护者与 AI 协作层,走闭环时可以无视。Codex Local 与 Codex Cloud 读取根目录 `AGENTS.md`;Claude Code 通过 `CLAUDE.md` 导入同一份规范。角色、分发、验收与修复协议在 [docs/agents/delivery.md](docs/agents/delivery.md),本 README 不重复。`CONTEXT.md` 是术语与仓库职责的权威来源。各环境通过 GitHub 任务分支与 PR 交接;硬件验证须在实际 MPS/CUDA 设备上完成,CPU 检查不能代替。
+走实践闭环的读者无需阅读维护者文档。[AGENTS.md](AGENTS.md) 是维护者与 AI 协作的入口，[CONTEXT.md](CONTEXT.md) 定义术语与仓库职责。跨环境交接与硬件证据见[科研实践纪律](docs/agents/research-practice.md)；CPU 检查不能代替实际 MPS/CUDA 验证。

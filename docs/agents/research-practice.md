@@ -1,6 +1,6 @@
 # 科研实践纪律
 
-论文选读、复现、实验、报告或硬件结论时读取本文件。硬边界仍以根 `AGENTS.md` 为准;这里保留原协作规范中的细则。合并权威不在本文件:Agent 不合并,habit squash-merge。
+论文选读、复现、实验、报告或审查硬件结论时，按以下规则保留可追溯的证据。
 
 ## 目录职责
 
@@ -24,17 +24,17 @@
 - **复现不许跳级**:按理论指南 §6.3 和 [复现清单](../../templates/repro-checklist.md),依次完成环境 → demo → checkpoint 评测 → 小规模训练 → 完整训练;记录当前级别的结果后再进入下一级。
 - **方法论章节映射**:论文筛选与阅读 → Table 4、§4.3;环境排查 → Table 6;实验记录 → §6.4;baseline / ablation / fair comparison → §6.6、Table 7;报告叙事线 → §4.4–4.5。方法论问题引用对应章节,再结合当前任务落地,不另造流程或大段复述理论。不得编辑或删除根目录《计算机视觉科研入门指南.pdf》。
 
-## 本地、云端与 GPU 服务器
+## 实际运行环境
 
 各环境从 GitHub 获取同一任务分支与提交,共同遵守根 `AGENTS.md`;硬件相关结论以对应设备上的真实执行为依据。
 
 | 环境 | 主要职责 | 验证边界 |
 | --- | --- | --- |
 | Mac 本地 Codex | 本地调试、Apple Silicon MPS 验证 | 记录实际 MPS 使用情况,CPU 回退须明示 |
-| Codex Cloud | 文档维护、Issue 处理、代码审查、轻量 CPU 检查 | CPU 测试不构成 MPS/CUDA 硬件验证 |
+| CPU 环境 | 轻量 CPU 检查 | CPU 测试不构成 MPS/CUDA 硬件验证 |
 | GPU 服务器 | 需要 CUDA 的训练与模型评估 | 记录实际 GPU、CUDA 与依赖版本及运行结果 |
 
-仓库没有统一的 build / lint / test 命令。文档修改检查 Markdown 引用、路径、术语及规则一致性;任务代码的检查在对应上游实现与实际环境中完成。交付时写清已执行的检查、结果和未验证事项;不要为文档维护启动训练,不得把云端 CPU 测试冒充为 MPS/CUDA 验证。
+文档变更按[验证说明](build.md)检查。交付时写清已执行的检查、结果和未验证事项。
 
 ## 跨环境交接
 
@@ -42,4 +42,4 @@
 
 ## 语言
 
-笔记、记录、报告与协作说明使用中文;代码、命令、标识符及 baseline、ablation、checkpoint 等英文术语保留英文。Issue/PR 正文使用中文。固定标题、准则 ID、Code Review Rules 与 Conventional Commit subject 使用英文。
+科研笔记、实验记录、报告与仓库自有协作说明使用中文；代码、命令、标识符及 baseline、ablation、checkpoint 等术语保留英文。固定标题与准则 ID 使用英文。GitHub 上的 agent 协作语言由根 [AGENTS.md](../../AGENTS.md) 规定。
