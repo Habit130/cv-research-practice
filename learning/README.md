@@ -25,6 +25,13 @@
 
 **练习**:在本仓库目录之外建一个文件夹。写一个 `.py` 文件,用函数读取一个你自己做的整数文本文件,用 list 保存,打印个数与合计。在终端里 `cd` 到该文件夹后运行。再用 `pip` 安装一个第三方包并成功 `import`。不要把这个练习放进本仓库。
 
+按 9.2 的示例安装时用包名 `Pillow`。在 Python 中导入时用 `PIL`。在运行练习脚本的同一个 Python 环境中执行下面两条命令。如果运行脚本用的是 `python3`,两条命令都用 `python3`。第二条打印 `PIL OK` 就表示导入成功。
+
+```sh
+python -m pip install Pillow
+python -c "import PIL; print('PIL OK')"
+```
+
 **自检**:不看教程也能解释缩进;能独立写出 `if` / `for` / 函数;能在终端进入脚本所在目录并运行;能读一个文本文件;能安装并导入一个第三方包。做不到的那一项就回到对应章节,不要整本重读。
 
 **备选**:[Python 官方教程中文版](https://docs.python.org/zh-cn/3/tutorial/index.html) 只给已经会另一种编程语言的人。该页写明教程针对新入门 Python 的程序员,而不是新入门编程的初学者,所以不是零基础第一站。2026-10-23 读到的是 3.15.1 文档。
@@ -48,7 +55,7 @@
 1. `git clone`
 2. 改一个文本文件,用 `git diff` 看改动,再 `git add` 与 `git commit`
 3. `git push`
-4. 建一个 branch,把另一次提交推上去,并向该仓库自己的默认分支开一个 pull request
+4. 在克隆下来的仓库里用 `git switch -c practice-notes` 新建并切换分支。再按第 2 步做一次提交,然后用 `git push -u origin practice-notes` 首次推送这个分支。回到 GitHub 上自己的仓库开 pull request,把 `base` 选为该仓库实际的默认分支,把 `compare` 选为刚推上去的 `practice-notes`。
 
 练习文件留在那个仓库。不要把练习提交进本流程仓库。
 
@@ -74,6 +81,8 @@
 **选读范围**:知道怎样打开终端、怎样 `conda create`、怎样 `conda activate`、怎样往环境里安装一个包,以及怎样记下实际版本。不读通道配置、整站更新或图形界面 Navigator。
 
 **练习**:按主资料 Before you start 选择一个最小安装器。优先看它点名的 Miniforge,而不是默认走进 Anaconda 仓库。安装步骤用备选里的 Miniforge 说明。然后新建一个只属于这次练习的环境,激活它,用 `pip` 或 `conda` 安装一个小包,把 `conda list` 或 `pip show` 里的实际版本记下来。不要复用别人机器上的 `cvpractice` 环境,也不要在这一步安装本仓库 Phase 0 的那套钉死版本——那是进入正式闭环之后的事。
+
+例如,在已激活的练习环境里用 `pip` 装好 Pillow 后,运行 `python -m pip show Pillow`。从本次输出的 `Name:` 行抄下包名,从 `Version:` 行抄下版本,记在练习笔记里。查其他用 `pip` 安装的包时,把命令里的 `Pillow` 换成安装时用的包名。
 
 **自检**:能说出当前终端在哪个目录、Python 来自哪个环境;能把刚装上的包名和版本写下来。写不出版本,就还不能进入下一步。
 
